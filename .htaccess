@@ -1,0 +1,15 @@
+RewriteEngine On
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^collections/([A-Za-z0-9-]+)/?$ shop.php?collection=$1 [QSA,L]
+RewriteRule ^product/([A-Za-z0-9-]+)/?$ product.php?slug=$1 [QSA,L]
+RewriteRule ^blogs/([A-Za-z0-9-]+)/?$ blog-post.php?slug=$1 [QSA,L]
+RewriteRule ^page/([A-Za-z0-9-]+)/?$ page.php?slug=$1 [QSA,L]
+RewriteRule ^about/?$ about.php [QSA,L]
+RewriteRule ^categories/?$ categories.php [QSA,L]
+RewriteRule ^services/?$ services.php [QSA,L]
+RewriteRule ^contact/?$ contact.php [QSA,L]
+RewriteRule ^blog/?$ blog.php [QSA,L]
+RewriteRule ^cart/?$ cart.php [QSA,L]
+RewriteRule ^checkout/?$ checkout.php [QSA,L]
